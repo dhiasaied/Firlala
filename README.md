@@ -31,7 +31,7 @@ Firlala is an interactive 3D web application for children and families. A visito
 
 The application runs entirely in the browser. There is no server, no database and no account. Trees and gifts travel inside links, and every message is encrypted for the tree that receives it.
 
-The name joins *fir* and *fa-la-la*. The concept was inspired by [abeto.app](https://abeto.app/). The code, characters, 3D models, textures, illustrations, interface, copy and sound of Firlala were made for this project.
+The name joins *fir* and *fa-la-la*. The code, characters, 3D models, textures, illustrations, interface, copy and sound of Firlala were made for this project.
 
 ## Project Objectives
 
